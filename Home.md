@@ -28,3 +28,19 @@ Whenever StDebugger
 ### 2. Debugging from Playground (Or most code presenters)
 
 ### 3. Programmatically opening a Seeker Debug Session.
+
+## Writing your own Queries.
+
+``` smalltalk
+executeQueryIn: aSeekerDebugger
+|query|
+"Lists the variable name for all the assignments of an execution."
+query := Query from: seeker programStates
+ select: [:state| state node isAssignment] 
+ collect: [:state| New with: {
+		(#bytecodeIndex -> state bytecodeIndex) "Mandatory field".
+		(#varName -> state node variable variable name).
+		}]
+.
+seeker ui showResult: query asSeekerResultsCollection  
+``` smalltalk
