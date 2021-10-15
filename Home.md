@@ -16,4 +16,15 @@ Metacello new
 #SeekerInstallHelpers asClass install.
 ```
 
-## Work
+You should have a look at the readme in [Seeker main repository](https://github.com/maxwills/SeekerDebugger/).
+
+## How to debug with Seeker
+
+Seeker is an StDebugger extension that enables time traveling functionalities and the usage of Time Traveling Queries.
+Whenever StDebugger 
+
+### 1. Debugging a TestCase with Seeker
+
+### 2. Debugging from Playground (Or most code presenters)
+
+### 3. Programmatically opening a Seeker Debug Session.
