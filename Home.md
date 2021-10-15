@@ -43,7 +43,9 @@ Select the code, right click on it, and choose 'Debug it with Seeker'.
 
 ### 3. Programmatically opening a Seeker Debug Session.
 
-Use ``
+Use `SeekerSessionHelpers debugSession: aBlock`. The execution corresponds to every instruction executed by a Block.
+
+To conditionally start a debugging session, use `SeekerSessionHelpers debugSessionIfKeysPressed: aBlock`. It will open a Seeker debugging session only if cmd+shift is pressed during the instruction execution.
 
 ## No breakpoints. Use Seeker Markers instead.
 
