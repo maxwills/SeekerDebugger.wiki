@@ -50,13 +50,13 @@ Use ``
 Breakpoints (or Halts) are not supported in the current version.
 Instead, you can use Seeker Markers to create bookmarks in your execution. 
 Use any of the following functions:
-
+``` smalltalk
 SeekerSessionHelpers marker
 
 SeekerSessionHelpers marker: aString
-
+```
 These functions do nothing. However, they'll be identified by seeker, creating timestamps so you can time-travel from one to another.
-
+The example used is: `GeneralSeekerExamples >> #markersExample `
 
 ## Writing your own Queries.
 
