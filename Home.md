@@ -61,15 +61,20 @@ The example used is: `GeneralSeekerExamples >> #markersExample `
 ## Writing your own Queries.
 
 ``` smalltalk
-executeQueryIn: aSeekerDebugger
+allAssignmentsVariables: aSeekerDebugger
 |query|
 "Lists the variable name for all the assignments of an execution."
-query := Query from: seeker programStates
+query := Query from: aSeekerDebugger programStates
  select: [:state| state node isAssignment] 
  collect: [:state| New with: {
 		(#bytecodeIndex -> state bytecodeIndex) "Mandatory field".
 		(#varName -> state node variable variable name).
 		}]
 .
-seeker ui showResult: query asSeekerResultsCollection  
+aSeekerDebugger ui showResult: query asSeekerResultsCollection  
 ```
+
+### What is in the query?
+- From.
+- Select.
+- Collect.
