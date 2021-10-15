@@ -13,6 +13,7 @@ Metacello new
     repository: 'github://maxwills/SeekerDebugger:main';
     load.
     
-#SeekerInstallHelpers asClass install.```
+#SeekerInstallHelpers asClass install.
+```
 
 ## Work
