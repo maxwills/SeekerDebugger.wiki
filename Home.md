@@ -86,5 +86,10 @@ The result should appear in the Query tab. (It needs to be changed manually at t
 - Select.
 - Collect.
 
-### Others
+### Queries definition location
 Current queries are (mostly) defined as instance methods of the class SeekerTraceQueriesInterface.
+
+## Customizing the conditional debugging modifier keys
+
+The keys combination that will trigger a programmatic conditional seeker debugging session is coded in the method: `SeekerGlobals >> #updateModifierKeys:`.
+To customize the combination, modify that method.
