@@ -16,7 +16,12 @@ Metacello new
 #SeekerInstallHelpers asClass install.
 ```
 
-You should have a look at the readme in [Seeker main repository](https://github.com/maxwills/SeekerDebugger/).
+You should have a look at the readme in [Seeker main repository](https://github.com/maxwills/SeekerDebugger/).  
+It includes the quick reference document.
+
+## Does it works?
+Use the Seeker Warmup command to launch a Seeker Debugging session, and try launching queries.
+Go to world menu 'Library' and click on 'Seeker Warmup'.
 
 ## How to debug with Seeker
 
