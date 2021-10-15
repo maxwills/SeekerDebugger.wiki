@@ -83,3 +83,6 @@ The result should appear in the Query tab. (It needs to be changed manually at t
 - From.
 - Select.
 - Collect.
+
+### Others
+Current queries are (mostly) defined as instance methods of the class SeekerTraceQueriesInterface.
