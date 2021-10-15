@@ -72,4 +72,4 @@ query := Query from: seeker programStates
 		}]
 .
 seeker ui showResult: query asSeekerResultsCollection  
-``` smalltalk
+```
