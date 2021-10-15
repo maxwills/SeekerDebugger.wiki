@@ -59,9 +59,10 @@ These functions do nothing. However, they'll be identified by seeker, creating t
 The example used is: `GeneralSeekerExamples >> #markersExample `
 
 ## Writing your own Queries.
+As an example, put this code in a class side method.
 
 ``` smalltalk
-allAssignmentsVariables: aSeekerDebugger
+MyQueries class >> allAssignmentsVariables: aSeekerDebugger
 |query|
 "Lists the variable name for all the assignments of an execution."
 query := Query from: aSeekerDebugger programStates
@@ -73,6 +74,10 @@ query := Query from: aSeekerDebugger programStates
 .
 aSeekerDebugger ui showResult: query asSeekerResultsCollection  
 ```
+
+Then From Seeker Scripting tab, execute
+`MyQueries allAssignmentsVariables: seeker`.
+The result should appear in the Query tab. (It needs to be changed manually at the moment)
 
 ### What is in the query?
 - From.
