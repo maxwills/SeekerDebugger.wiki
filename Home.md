@@ -63,17 +63,17 @@ The example used is: `GeneralSeekerExamples >> #markersExample `
 As an example, put this code in a class side method.
 
 ``` smalltalk
-MyQueries class >> allAssignmentsVariables: aSeekerDebugger
-|query|
+|query t|
 "Lists the variable name for all the assignments of an execution."
-query := Query from: aSeekerDebugger programStates
+t := AutoType new.
+query := Query from: seeker programStates
  select: [:state| state node isAssignment] 
- collect: [:state| New with: {
-		(#bytecodeIndex -> state bytecodeIndex) "Mandatory field".
-		(#varName -> state node variable variable name).
-		}]
+ collect: [:state| t newWith
+		bytecodeIndex: state bytecodeIndex;
+		varNam: state node variable variable name;
+		endWith]
 .
-aSeekerDebugger ui showResult: query asSeekerResultsCollection  
+seeker ui showResult: query asSeekerResultsCollection  
 ```
 
 Then From Seeker Scripting tab, execute
