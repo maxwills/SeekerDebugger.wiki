@@ -13,8 +13,6 @@ Metacello new
     repository: 'github://maxwills/SeekerDebugger:main';
     onWarning: [ :ex | ex resume ];
     load.
-    
-#SeekerInstallHelpers asClass install.
 ```
 
 You should have a look at the readme in [Seeker main repository](https://github.com/maxwills/SeekerDebugger/).  
