@@ -11,6 +11,7 @@ Begin by executing the following code in a Playground of a Moose 9 image.
 Metacello new
     baseline: 'Seeker';
     repository: 'github://maxwills/SeekerDebugger:main';
+    onWarning: [ :ex | ex resume ];
     load.
     
 #SeekerInstallHelpers asClass install.
